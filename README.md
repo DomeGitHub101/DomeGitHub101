@@ -15,6 +15,7 @@ I enjoy building end-to-end data pipelines, reliable backend APIs, and practical
 | :--- | :--- | :--- |
 | [**thai-econ-pipeline**](https://github.com/DomeGitHub101/thai-econ-pipeline) | End-to-end THB exchange rate ELT pipeline with automated data quality checks & CI | `Python` `Dagster` `dbt` `Soda Core` `PostgreSQL` `Docker` `GitHub Actions` |
 | [**bkk-pm25-pipeline**](https://github.com/DomeGitHub101/bkk-pm25-pipeline) | End-to-end Bangkok PM2.5 ELT pipeline (`raw/core/mart`) served via API & interactive map | `Airflow` `PostgreSQL` `FastAPI` `Leaflet` `Python` |
+| [**thailand-weather-etl**](https://github.com/DomeGitHub101/thailand-weather-etl) | End-to-end Thailand 5-city historical weather ETL pipeline with idempotent upserts, data quality checks & CI | `Python` `Airflow` `PostgreSQL` `Docker` `pytest` `GitHub Actions` |
 | [**olist-data-warehouse**](https://github.com/DomeGitHub101/olist-data-warehouse) | E-commerce analytical data warehouse built on the Olist dataset | `Python` `Airflow` `dbt` `PostgreSQL` |
 | [**receipt-dashboard**](https://github.com/DomeGitHub101/receipt-dashboard) | Full-stack expense tracking dashboard with automated receipt OCR | `React` `TypeScript` `FastAPI` `PostgreSQL` `OCR` |
 
